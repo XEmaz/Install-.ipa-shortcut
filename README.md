@@ -1,4 +1,4 @@
-.ipa firm guide
+# .ipa firm guide
 
 I created a guide for beginners explaining how .ipa files installation works on idevice trought shortcut, you can analize, learn and test by yourself
 
